@@ -1,0 +1,16 @@
+.texto-esqueceu-senha{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 5px;
+    font-size: 11px;
+
+    padding-bottom: 25px;
+
+    /* border: solid 2px orange; */
+}
+
+.txt{
+    text-decoration-line: underline;
+
+}

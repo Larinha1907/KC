@@ -1,0 +1,20 @@
+.input-usuario{
+    width: 286px;
+    height: 45px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+
+    border-radius: 25px;
+    font-size: 18px;
+    background-color: #dfc7b7;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    color: #764529;
+}
+
+.input-usuario:focus{
+    outline: solid 2px #764529;
+}

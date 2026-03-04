@@ -1,0 +1,12 @@
+.texto-criar-conta{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 5px;
+    font-size: 15px;
+    padding-bottom: 20px;
+}
+
+.txt{
+    text-decoration-line: underline;
+}
